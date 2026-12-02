@@ -1,0 +1,1 @@
+{"description":"The Microwave's Best Excuse — a one-line excuse from a microwave that stopped heating but kept spinning, for the make.fun bounty u-bussines-alfie-the-microwave-s-best-excuse-d1275488.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"makefun-microwave-excuse","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
